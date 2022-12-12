@@ -12,7 +12,7 @@ De verwachte ontwerp richtlijnen
 
 # Ontwerp keuzes
 
-`voor getailleerde stuk beschrijving en huidige prijs per onderdeel zie de BOM-lijst (Bill Of Materials) [[[BOM / kostprijs berekening.](https://github.com/schoetec/SwiftSqueakBox/wiki/BOM---kostprijs-berekening.)]]`  
+`voor getailleerde stuk beschrijving en huidige prijs per onderdeel zie de BOM-lijst (Bill Of Materials)` [[BOM / kostprijs berekening.]] 
 * Vermits iedereen wel ergens een USB lader heeft gaat de voedings aansluiting bestaan uit een USB connector.  
 * Vermits het tegen regen bestand moet zijn best inbouwen in een IP64 gekeurde omsluiting. Keuze een aftakdoos van 70mm op 70mm.   
 * Vermits de frequentie karakteristieken en weerbestendigheid werd besloten om een luidspreker van Visaton te gebruiken ([K40SQ](https://www.visaton.de/en/products/drivers/miniature-speakers/k-40-sq-8-ohm)). Deze is IP65 en heeft een goede frequentie bereik ([Technische Fiche](https://www.visaton.de/sites/default/files/dd_product/K%2040%20SQ.pdf)). Het nadeel van deze keuze is echter de iets hogere prijs +/- 5 euro per stuk duurder dan niet IP65 varianten.  
