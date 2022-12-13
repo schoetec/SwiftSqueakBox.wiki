@@ -19,8 +19,8 @@ DIP | 1 | 8P |   | 8PT 8P DIL IC VOET |   | Velleman |   |   | 0,28
 DIP | 1 | 14P |   | 14PT 14P DIL IC   VOET, 300MIL, TULP-TYPE |   | Velleman | 1,1 | 1,1 |  
 LS1, | 1 | Speaker | Visaton K40SQ |   | https://www.gotron.be/4-0cm-miniatuur-luidsprelker-8-ohm-1.html |  |  | 6,85 | 6,25
 LS1, | 1 | Speaker | Speaker | Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical | Speaker |   | 3,5 |   |  
-JST   Jumper PW | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html |  |  |  |   | 1,25
-JST Jumper LS | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html |  |  |  |   | 1,25
+JST   Jumper PW | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html | | | | 1,25
+JST Jumper LS | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html |  |  |  | 1,25
 Aftakdoos | 1 |   | Legrand   aftakdoos 7 ingangen IP54 + 5 klemaansluiting | https://www.brico.be/nl/gereedschap-installatie/elektra/kabels-kabelafdekkingen-en-toebehoren/elektrakabel-accessoires/legrand-aftakdoos-7-ingangen-ip54-5-klemaansluiting/3107767 |  |  | 1,89 | 1,99 | 1,99
 Print V3 | 1 |   |   |   |   |   |   |   | 10
 Print   V2 | 1 |   |   |   | x5 |   |   | 13,16 |  
