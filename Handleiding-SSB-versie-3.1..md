@@ -1,7 +1,7 @@
 
 ![versie3](https://user-images.githubusercontent.com/119813734/208240168-52935e06-bec5-4f29-9289-a8af2290ad1d.jpg)
 
-
+Het gebruik is heel eenvoudig, de usb stekker in een usb voeding connecteren en dat is het. De opnames op het SD-kaartje zullen nu automatisch in een lus worden afgespeeld. Om af te zetten gewoon de usb ontkoppelen.
 
 ![SSB_Versie3_annotated](https://user-images.githubusercontent.com/119813734/207175463-d3d2c633-87bb-480f-b03d-c7bf49372238.jpg)
 
