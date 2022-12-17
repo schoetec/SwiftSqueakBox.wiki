@@ -4,7 +4,9 @@ Deze moeten een numerieke bestandsnaam hebben dus :
 > 0002.mp3    
 > etc..  
 
-_TODO screenshot_
+Hieronder een schermafbeelding, veronderstel dat de micro SD kaart gekend is als "USB Drive D:"
+
+![directUnderRoot](https://user-images.githubusercontent.com/119813734/208241109-45251560-21b9-4710-8927-e62c0439d795.jpg)
 
 Een belangrijke opmerking het is niet noodzakelijk het bestand 0001.mp3 dat eerst gaat afgespeeld worden.  
 Het is het eerste op de kaart gecopierde bestand dat eerst zal worden afgespeeld, dus onafhankelijk van de bestandsnaam.  
@@ -24,4 +26,7 @@ En de mp3 bestanden in de folders moeten ook een numerieke waarde krijgen bv. :
 > 02/002.mp3  
 > ... 
 
-_TODO screenshot_ 
+Hieronder een schermafbeelding, veronderstel dat de micro SD kaart gekend is als "USB Drive D:"
+
+![underSubfolder_](https://user-images.githubusercontent.com/119813734/208241122-5c9d7e23-ae03-4397-b28d-47ea70f901a9.jpg)
+
