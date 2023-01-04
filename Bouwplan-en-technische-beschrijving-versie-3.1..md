@@ -21,7 +21,7 @@ Het printplaatje word verzekerd met 2 klein M2 vijsjes. Vergeet niet de plaatsen
 
 ![ssb_version3_exp_view](https://user-images.githubusercontent.com/119813734/209943975-67ee16f5-7d1d-4fc1-ba19-d2451175e16a.jpg)
 
-De kabel doorvoer en de knikbeschermingsmof kunne dan met krimpkous verder worden afgewerkt.
+De kabel doorvoer en de knikbeschermingsmof kunnen dan met krimpkous verder worden afgewerkt.
 De kabel heeft een trekbeveiliging d.m.v een kabelbinder en verlijming m.b.v lijmpistool (zie bovenstaande foto).
 
 ![ssb_version3_final](https://user-images.githubusercontent.com/119813734/209943942-b0b2bc64-bb6e-4a66-8509-7c427ec8702a.jpg)
