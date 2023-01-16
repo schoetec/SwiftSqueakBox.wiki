@@ -1,3 +1,6 @@
+Opmerking wees voorzichtig met namaak mp3 modules MP3-TF-16P het kan dat deze niet werkt !!
+Dus bestel beter de iets duurdere DFPlayer van DFRobot via een gekende verkoper, dit helaas kost een 3euro meer.
+
 Ref | Qnty | Value | Cmp name | Footprint | Description | Vendor | V3
 -- | -- | -- | -- | -- | -- | -- | --
 C1, | 1 | 0.1uf | C | Capacitor_THT:C_Rect_L4.6mm_W2.0mm_P2.50mm_MKS02_FKP02 | Unpolarized   capacitor | TDK   FG18X7R1H104KNT00 | 0,48
@@ -22,7 +25,7 @@ USB-A  Stekker | 1 |   |   |   |   |   | 0,69
 USB-A  Knikbeschermingsmof |   |   |   |   |   |   | 0,69
 Kopp Plint Goot | 2 |   | Plint goot als   PCB steun | Kopp plintgoot   9x5mm zelfklevend wit 2m : 3,79Euro  {   (3,79*7*2)/200 } | https://www.brico.be/nl/kabelgoten/kopp-plintgoot-9x5mm-zelfklevend-wit-2m/5625362 | | 0,27
 N&B | 6 |   |   |   | Bout+Moer   M3 10mm *2 + Vinay clip *2 + tec7 + hot glue + krimp-kous | | 2
-  |   |   |   |   |   | Totaal: | 33,88
+  |   |   |   |   |   | Totaal: | 33,88 (36,88)
 
 
 
