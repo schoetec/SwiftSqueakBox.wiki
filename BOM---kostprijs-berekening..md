@@ -7,7 +7,7 @@ R2, | 1 | 10K | R | Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizonta
 R3, | 1 | 1K | R | Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal | Resistor |   | 0,11
 RV1, | 1 | 10K | R_POT_TRIM-Device | Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical |   | PT10LV10-103A2020-S | 0,95
 SW1, | 1 | Pause | SW_Push | Button_Switch_THT:SW_PUSH_6mm_H4.3mm | Push button   switch, generic, two pins | B3F-1020 | 0,67
-U1, | 1 | dfplayer | dfplayer-dfplayer | DFPlayer | AZ-Delivery levert enkel nog MP3-TF-16P, best bestellen via [DFRobot](https://www.dfrobot.com/product-1121.html) |   | 2,99(6 voor DFRobot)
+U1, | 1 | dfplayer | dfplayer-dfplayer | DFPlayer | Pas op voor MP3-TF-16P,eventueel bestellen via [DFRobot](https://www.dfrobot.com/product-1121.html) of [Digikey](www.digikey.be)|   | 2,99(6 voor DFRobot)
 U2, | 1 | ATtiny45V | ATtiny45U   Microchip Attiny | Package_DIP:DIP-8 |   | ATTINY45V | 3,52
 DIP | 1 | 8P |   | 8PT 8P DIL IC VOET |   | Velleman | 0,28
 LS1, | 1 | Speaker | Visaton K50FLS |   |   |   | 6,42
