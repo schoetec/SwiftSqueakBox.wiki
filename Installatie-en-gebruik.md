@@ -25,23 +25,24 @@ Dan het connectie punt SSB en verlengkabel ook afplakken:
 
 # Waar te plaatsen.
 De SSB in de buurt van de nestkast te plaatsen. 
-En zelfs eventueel een beetje naar boven gericht (maar let wel op met dat de luidspreker geen drinkbakje wordt). 
+En zelfs eventueel een beetje naar boven gericht (maar let er wel op dat de luidspreker geen drinkbakje wordt). 
 De bedoeling is dat je de aandacht trekt van de hoogvliegers.
 
-En dus best monteren met het staartje naar beneden:
+En monteren met het staartje naar beneden !!! :
 
 ![IMG_4914](https://user-images.githubusercontent.com/119813734/220475734-c0136621-9730-4f96-8404-29fb03f52ed9.JPG)
 
 # De geluidsterkte en wanneer te gebruiken.
-Daar zijn verschillende meningen over, sommige zeggen zo hard mogelijk andere bronnen vermelden net zo hard als een normale roep van een zwaluw.
-Zelf denk ik dat je het laatste moet doen dus niet te hard zetten. De SSB is gebouwd met dit in gedachte. Het kan niet de bedoeling zijn om je buren of de zwaluwen op een graspop-geluidsniveau zwaluwconcert te trakteren.
+Daar zijn verschillende meningen over sommige zeggen zo hard mogelijk terwijl andere bronnen vermelden dat het net zo hard als een normale roep van een zwaluw moet staan.
+Zelf denk ik dat je het laatste moet doen dus niet te hard zetten. De SSB is gebouwd met dit in gedachte. Het kan niet de bedoeling zijn om je buren of de zwaluwen op een graspop-geluidsniveau zwaluwconcert te trakteren.(De SSB geeft een 85db geluidsdruk op 1m van de speaker, dat zou genoeg moeten zijn)
 Het geluid afspelen in blokken van een 2-tal uren,start vanaf 8h30/9u, met telkens 2u ertussen en dan vanaf 17u tot en met 21u continue. Dat is de moment waarop ze thuiskomen. En dit vanaf half mei... (dit is maar een richtlijn)
 Het aan/uit schakelen kan je doen met een schakelklok.
 
-Voorbeeld schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
+Voorbeeld van een schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
+
 ![image](https://user-images.githubusercontent.com/119813734/220474804-7d040c02-4430-4e0d-b120-219ced893821.png)
 
-# Voorbeeld mp3 files:
+# Te gebruiken mp3 files:
 
 [mp3 voorbeelden](https://github.com/schoetec/SwiftSqueakBox/tree/main/SwiftSqueakBox/mp3_SSB)
 
