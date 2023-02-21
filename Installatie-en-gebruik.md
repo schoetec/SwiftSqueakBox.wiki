@@ -12,7 +12,7 @@ Zelf gebruik ik een adapter van Apple, maar een van Hama is ook ook goed (max 1A
 ![IMG_4907](https://user-images.githubusercontent.com/119813734/220475163-29dbbef0-9698-47ee-8f0d-f7d905c6e6f6.JPG)
 
 # Enige bescherming tegen waterschade.
-Ik heb testen uitgevoerd in regen met een verticaal geïnstalleerde SSB, en alhoewel er geen echte water insijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met wat weerbestendige tape. Alsook het connectie punt tussen de usb verlengkabel en SSB.
+Ik heb testen uitgevoerd in regen met een verticaal geïnstalleerde SSB, alhoewel er geen echte water insijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met wat weerbestendige tape. Alsook het connectie punt tussen de USB verlengkabel en SSB.
 Een goede plakband is de Tesa reparatie tape.
 
 Randen afplakken, bovenkant en zijkant (de bovenkant is de kant zonder staartje):
