@@ -19,7 +19,7 @@ Randen afplakken, bovenkant en zijkant (de bovenkant is de kant zonder staartje)
 
 ![IMG_4911](https://user-images.githubusercontent.com/119813734/220475390-b0e2399e-807b-4ab7-a854-86d0310a3855.JPG)
 
-Dan het connectie punt SSB en verlangkabel ook afplakken: 
+Dan het connectie punt SSB en verlengkabel ook afplakken: 
 
 ![IMG_4912](https://user-images.githubusercontent.com/119813734/220475432-2cbd6a69-e85f-45b0-a6fc-db4deb101f9d.JPG)
 
