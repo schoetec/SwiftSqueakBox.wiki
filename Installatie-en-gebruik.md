@@ -1,3 +1,40 @@
-#Voorbeeld mp3 files:
+# Gebruik een USB verlengkabel.
+Om de SSB te verbinden met de USB voeding kan je best een USB verlangkabel aanschaffen. Wees wel indachtig dat je voor deze toepassing enkel een voedingskabel nodig hebt, dus GEEN datakabel. Dit maakt dat een goedkope kabel goed genoeg is.
+Verlengkabels zijn gemakkelijk te vinden bij winkels als Mediamarkt, Cloolblue, Conrad etc...
+
+![IMG_4907](https://user-images.githubusercontent.com/119813734/220475163-29dbbef0-9698-47ee-8f0d-f7d905c6e6f6.JPG)
+
+
+# Enige bescherming tegen waterschade.
+Ik heb testen uitgevoerd in de regen met een verticaal geïnstalleerde SSB, en alhoewel er geen echte waterinsijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met wat weerbestendige tape. Alsook het connectie punt tussen de usb verlengkabel en SSB.
+Een goede plakband is de Tesa reparatie tape.
+
+Randen afplakken, bovenkant en zijkant (de bovenkant is de kant zonder staartje):
+
+![IMG_4911](https://user-images.githubusercontent.com/119813734/220475390-b0e2399e-807b-4ab7-a854-86d0310a3855.JPG)
+
+Dan het connectie punt SSB en verlangkabel ook afplakken: 
+
+![IMG_4912](https://user-images.githubusercontent.com/119813734/220475432-2cbd6a69-e85f-45b0-a6fc-db4deb101f9d.JPG)
+
+# Waar te plaatsen.
+De SSB in de buurt van de nestkast te plaatsen. 
+En zelfs een beetje naar boven gericht. 
+De bedoeling is dat je de aandacht trekt van de hoogvliegers.
+
+En best monteren met het staartje naar beneden:
+
+![IMG_4914](https://user-images.githubusercontent.com/119813734/220475734-c0136621-9730-4f96-8404-29fb03f52ed9.JPG)
+
+# De geluidsterkte en wanneer te gebruiken.
+De geluidssterkte daar zijn verschillende meningen over, sommige zeggen zo hard mogelijk andere bronnen vermelden net zo hard als een normale roep van een zwaluw.
+Zelf denk ik dat je het laatste moet doen dus niet te hard zetten. De SSB is gebouwd met dit in gedachte. Het kan niet de bedoeling zijn om je buren of de zwaluwen op een graspop geluidsniveau zwaluwconcert te trakteren ;)
+Het geluid afspelen in blokken van een 2-tal uren, beginnend vanaf 8h30/9u, met telkens 2u ertussen en vanaf 17u tem 21u continue. Want dat is de moment waarop ze thuiskomen. En dit vanaf half mei... (dit is maar een richtlijn)
+De geluidsbestanden staan automatisch op repeat ,dus gewoon een schakelklok gebruiken en vanaf dan is het gewoon wachten .... en wachten.... en wachten ;)
+
+Voorbeeld schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
+![image](https://user-images.githubusercontent.com/119813734/220474804-7d040c02-4430-4e0d-b120-219ced893821.png)
+
+# Voorbeeld mp3 files:
 
 [mp3 voorbeelden](https://github.com/schoetec/SwiftSqueakBox/tree/main/SwiftSqueakBox/mp3_SSB)
