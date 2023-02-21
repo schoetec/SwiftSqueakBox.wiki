@@ -1,12 +1,18 @@
+# Belangrijk !!
+1. Zo vlug de nest gevonden is door het gelukkig paar, is de SSB niet meer nodig.
+2. Denk aan je buren, niet iedereen heeft behoefte aan een zwaluw geluidsconcert gans de dag !!
+3. Monteer het bakje op een veilige plaats.
+
 # Gebruik een USB verlengkabel.
 Om de SSB te verbinden met de USB voeding kan je best een USB verlangkabel aanschaffen. Wees wel indachtig dat je voor deze toepassing enkel een voedingskabel nodig hebt, dus GEEN datakabel. Dit maakt dat een goedkope kabel goed genoeg is.
-Verlengkabels zijn gemakkelijk te vinden bij winkels als Mediamarkt, Cloolblue, Conrad etc...
+Verlengkabels zijn gemakkelijk te vinden bij winkels als Mediamarkt, Coolblue, Conrad etc...
+Voor de voedingsadapter best een goede gebruiken, de zeer goedkope adapters zijn niet altijd veilig !!
+Zelf gebruik ik een adapter van Apple, maar een van Hama is ook ook goed (max 1A/1000mA is perfect).
 
 ![IMG_4907](https://user-images.githubusercontent.com/119813734/220475163-29dbbef0-9698-47ee-8f0d-f7d905c6e6f6.JPG)
 
-
 # Enige bescherming tegen waterschade.
-Ik heb testen uitgevoerd in de regen met een verticaal geïnstalleerde SSB, en alhoewel er geen echte waterinsijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met wat weerbestendige tape. Alsook het connectie punt tussen de usb verlengkabel en SSB.
+Ik heb testen uitgevoerd in regen met een verticaal geïnstalleerde SSB, en alhoewel er geen echte water insijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met wat weerbestendige tape. Alsook het connectie punt tussen de usb verlengkabel en SSB.
 Een goede plakband is de Tesa reparatie tape.
 
 Randen afplakken, bovenkant en zijkant (de bovenkant is de kant zonder staartje):
@@ -19,18 +25,18 @@ Dan het connectie punt SSB en verlangkabel ook afplakken:
 
 # Waar te plaatsen.
 De SSB in de buurt van de nestkast te plaatsen. 
-En zelfs een beetje naar boven gericht. 
+En zelfs eventueel een beetje naar boven gericht (maar let wel op met dat de luidspreker geen drinkbakje wordt). 
 De bedoeling is dat je de aandacht trekt van de hoogvliegers.
 
-En best monteren met het staartje naar beneden:
+En dus best monteren met het staartje naar beneden:
 
 ![IMG_4914](https://user-images.githubusercontent.com/119813734/220475734-c0136621-9730-4f96-8404-29fb03f52ed9.JPG)
 
 # De geluidsterkte en wanneer te gebruiken.
-De geluidssterkte daar zijn verschillende meningen over, sommige zeggen zo hard mogelijk andere bronnen vermelden net zo hard als een normale roep van een zwaluw.
-Zelf denk ik dat je het laatste moet doen dus niet te hard zetten. De SSB is gebouwd met dit in gedachte. Het kan niet de bedoeling zijn om je buren of de zwaluwen op een graspop geluidsniveau zwaluwconcert te trakteren ;)
-Het geluid afspelen in blokken van een 2-tal uren, beginnend vanaf 8h30/9u, met telkens 2u ertussen en vanaf 17u tem 21u continue. Want dat is de moment waarop ze thuiskomen. En dit vanaf half mei... (dit is maar een richtlijn)
-De geluidsbestanden staan automatisch op repeat ,dus gewoon een schakelklok gebruiken en vanaf dan is het gewoon wachten .... en wachten.... en wachten ;)
+Daar zijn verschillende meningen over, sommige zeggen zo hard mogelijk andere bronnen vermelden net zo hard als een normale roep van een zwaluw.
+Zelf denk ik dat je het laatste moet doen dus niet te hard zetten. De SSB is gebouwd met dit in gedachte. Het kan niet de bedoeling zijn om je buren of de zwaluwen op een graspop-geluidsniveau zwaluwconcert te trakteren.
+Het geluid afspelen in blokken van een 2-tal uren,start vanaf 8h30/9u, met telkens 2u ertussen en dan vanaf 17u tot en met 21u continue. Dat is de moment waarop ze thuiskomen. En dit vanaf half mei... (dit is maar een richtlijn)
+Het aan/uit schakelen kan je doen met een schakelklok.
 
 Voorbeeld schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
 ![image](https://user-images.githubusercontent.com/119813734/220474804-7d040c02-4430-4e0d-b120-219ced893821.png)
@@ -38,3 +44,5 @@ Voorbeeld schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
 # Voorbeeld mp3 files:
 
 [mp3 voorbeelden](https://github.com/schoetec/SwiftSqueakBox/tree/main/SwiftSqueakBox/mp3_SSB)
+
+(En dan is het gewoon een kwestie van wachten en wachten en....)
