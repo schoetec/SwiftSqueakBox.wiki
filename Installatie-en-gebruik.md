@@ -50,5 +50,7 @@ Voorbeeld van een schakelklok eenvoudig te vinden bij de doe-het-zelf zaak.
 
 # Enkele referenties:
 [Attracting Common Swifts](http://www.commonswift.org/Attracting-Common-Swifts.html)
+
 [Boeiende scriptie : Vocal behaviour of the Common Swift Apus apus. Door Van Oudheusden, Rosanne](https://pure.rug.nl/ws/portalfiles/portal/14694694/rap73.pdf )
+
 [Geluids-spectrum van zwaluw roep.](https://wikidelia.net/wiki/Spectrograms_of_the_call_of_the_Common_Swift)
