@@ -17,7 +17,7 @@ LS1, | 1 | Speaker | Visaton K50FLS |   |   |   | 6,42
 JST   Jumper POWER | 1 |   | JST Jumper |   | JST Header / Connector, 2 krimpcontact |   | 0,25
 JST Jumper LS | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html | | 1,25
 Aftakdoos | 1 |   | Legrand   aftakdoos 7 ingangen IP54 + 5 klemaansluiting | | https://www.brico.be/nl/gereedschap-installatie/elektra/kabels-kabelafdekkingen-en-toebehoren/elektrakabel-accessoires/legrand-aftakdoos-7-ingangen-ip54-5-klemaansluiting/3107767 | | 1,99
-Print V3 | 1 |   |   |   |   |   | 10,73 
+Print V3.1 | 1 |   |   |   |   |   | 10,73 
 LS Rooster | 1 |   | Rooster :   50x100 1,15Euro (1,15/2) |   | https://www.gotron.be/meten-solderen/solderen/printplaten/testprint-50x100mm-met-soldeereilandjes.html | | 0,6
 kabel | 1 |   |   |   |   |   | 0,3
 USB-A  Stekker | 1 |   |   |   |   |   | 0,69
