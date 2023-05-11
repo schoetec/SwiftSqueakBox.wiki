@@ -17,15 +17,14 @@ LS1, | 1 | Speaker | Visaton K50FLS |   |   |   | 6,42
 JST   Jumper POWER | 1 |   | JST Jumper |   | JST Header / Connector, 2 krimpcontact |   | 0,25
 JST Jumper LS | 1 |   | JST Jumper |   | https://www.gotron.be/jst-jumper-2-draads-set.html | | 1,25
 Aftakdoos | 1 |   | Legrand   aftakdoos 7 ingangen IP54 + 5 klemaansluiting | | https://www.brico.be/nl/gereedschap-installatie/elektra/kabels-kabelafdekkingen-en-toebehoren/elektrakabel-accessoires/legrand-aftakdoos-7-ingangen-ip54-5-klemaansluiting/3107767 | | 1,99
-Print V3 | 1 |   |   |   |   |   | 10
-Print   GP | 1 |   |   |   |   |   |  
+Print V3 | 1 |   |   |   |   |   | 10,73 
 LS Rooster | 1 |   | Rooster :   50x100 1,15Euro (1,15/2) |   | https://www.gotron.be/meten-solderen/solderen/printplaten/testprint-50x100mm-met-soldeereilandjes.html | | 0,6
 kabel | 1 |   |   |   |   |   | 0,3
 USB-A  Stekker | 1 |   |   |   |   |   | 0,69
 USB-A  Knikbeschermingsmof |   |   |   |   |   |   | 0,69
 Kopp Plint Goot | 2 |   | Plint goot als   PCB steun | Kopp plintgoot   9x5mm zelfklevend wit 2m : 3,79Euro  {   (3,79*7*2)/200 } | https://www.brico.be/nl/kabelgoten/kopp-plintgoot-9x5mm-zelfklevend-wit-2m/5625362 | | 0,27
 N&B | 6 |   |   |   | Bout+Moer   M3 10mm *2 + Vinay clip *2 + tec7 + hot glue + krimp-kous | | 2
-  |   |   |   |   |   | Totaal: | 33,88 (36,88)
+  |   |   |   |   |   | Totaal: | 34,61 (37,61)
 
 
 
