@@ -8,7 +8,7 @@ Om de SSB te verbinden met de USB voeding kan je best een USB verlengkabel aansc
 Verlengkabels zijn gemakkelijk te vinden bij winkels als Mediamarkt, Coolblue, Conrad etc...
 Voor de voedingsadapter best een goede gebruiken, de zeer goedkope adapters zijn niet altijd veilig !!
 Zelf gebruik ik een adapter van Apple, maar een van Hama is ook ook goed (max 1A/1000mA is perfect).
-Een uitstekende en betrouwbare USB lader/voeding is de [Smahagel](https://www.ikea.com/be/nl/p/smahagel-usb-lader-met-1-poort-wit-70538728/) te verkrijgen bij IKEA.
+Een uitstekende , super goedkope en betrouwbare USB lader/voeding is de [Smahagel](https://www.ikea.com/be/nl/p/smahagel-usb-lader-met-1-poort-wit-70538728/) te verkrijgen bij IKEA.
 
 
 ![IMG_4907](https://user-images.githubusercontent.com/119813734/220475163-29dbbef0-9698-47ee-8f0d-f7d905c6e6f6.JPG)
