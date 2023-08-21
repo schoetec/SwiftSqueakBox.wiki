@@ -10,7 +10,9 @@ Voor de voedingsadapter best een goede gebruiken, de zeer goedkope adapters zijn
 Zelf gebruik ik een adapter van Apple, maar een van Hama is ook ook goed (max 1A/1000mA is perfect).
 Een uitstekende en betrouwbare USB lader/voeding is de [Smahagel](https://www.ikea.com/be/nl/p/smahagel-usb-lader-met-1-poort-wit-70538728/) te verkrijgen bij IKEA.
 
+
 ![IMG_4907](https://user-images.githubusercontent.com/119813734/220475163-29dbbef0-9698-47ee-8f0d-f7d905c6e6f6.JPG)
+
 
 # Bescherming tegen waterschade.
 Ik heb testen uitgevoerd in regen met een verticaal geïnstalleerde SSB, alhoewel er geen water insijpeling was, is het toch aangewezen om de randen van het deksel af te plakken met weerbestendige tape. Alsook het connectie punt tussen de USB verlengkabel en SSB is best te voorzien vqn een goede weerbestendige afdichting, indien nodig.
